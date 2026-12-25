@@ -4406,3 +4406,4 @@ function hit(k,c){return fetch('https://abacus.jasoncameron.dev/hit/gyeol-dental
 Promise.allSettled([hit('day-'+day,'today'),hit('total','total')]).then(function(o){if(o.every(function(x){return x.status==='rejected'}))box.hidden=true})})();
 
 (function(){var f=document.querySelector('.fab-kakao'),m=document.getElementById('maker');if(f&&m&&window.IntersectionObserver)new IntersectionObserver(function(e){f.classList.toggle('is-off',e[e.length-1].isIntersecting)}).observe(m)})();
+(function(){var a=document.querySelector('#doctors .sticky-split__aside'),d=document.querySelector('.site-header');if(!a||!d)return;function f(){var t=Math.min(d.offsetHeight+42,innerHeight-a.offsetHeight-20);a.style.setProperty('--doc-top',t+'px')}f();addEventListener('resize',f);addEventListener('load',f);if(window.ResizeObserver)new ResizeObserver(f).observe(a)})();
